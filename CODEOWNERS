@@ -1,0 +1,34 @@
+# MindFrame Code Owners
+# These owners will be automatically requested for review on PRs
+
+# Default owners for everything
+* @mindframe-io/core-team
+
+# Backend
+/platform-api/ @mindframe-io/backend-team
+
+# Frontend
+/platform-web/ @mindframe-io/frontend-team
+
+# Infrastructure
+/platform-infra/ @mindframe-io/devops-team
+
+# Documentation
+/platform-docs/ @mindframe-io/core-team
+
+# Security-sensitive files require security team review
+**/auth/ @mindframe-io/security-team
+**/security/ @mindframe-io/security-team
+**/*secret* @mindframe-io/security-team
+**/*credential* @mindframe-io/security-team
+SECURITY.md @mindframe-io/security-team
+
+# CI/CD configurations
+.github/ @mindframe-io/devops-team
+**/Dockerfile @mindframe-io/devops-team
+**/docker-compose*.yml @mindframe-io/devops-team
+**/*.tf @mindframe-io/devops-team
+
+# Package configurations
+**/package.json @mindframe-io/frontend-team
+**/pyproject.toml @mindframe-io/backend-team
