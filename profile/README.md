@@ -12,5 +12,5 @@ Earlier names for this product were MindFrame and Chatbooks. Its repository is p
 
 | Repository | What it is |
 |------------|------------|
-| `executive` | The product. Private. The earlier builds, including the December 2025 MindFrame platform, are kept in its commit history |
-| [`.github`](https://github.com/manifold-eng/.github) | This profile, and the default issue and pull request templates for the organization's repositories |
+| `executive` | The product. Private. The earlier versions of the product are kept in its commit history |
+| [`.github`](https://github.com/manifold-eng/.github) | This profile |

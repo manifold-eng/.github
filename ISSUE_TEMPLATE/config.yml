@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: 📚 Documentation
-    url: https://docs.mindframe.com
-    about: Check our documentation for answers
-  - name: 🛡️ Security Issues
-    url: https://github.com/manifold-eng/.github/blob/main/SECURITY.md
-    about: Report security vulnerabilities privately via security@mindframe.com
