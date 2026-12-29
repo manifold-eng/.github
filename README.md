@@ -21,7 +21,6 @@ This repository contains organization-wide GitHub configurations for the [Manifo
 ├── CONTRIBUTING.md
 ├── CODE_OF_CONDUCT.md
 ├── SECURITY.md
-├── CODEOWNERS
 ├── FUNDING.yml
 ├── dependabot.yml
 └── README.md               # This file
@@ -58,10 +57,6 @@ jobs:
 ### Dependabot
 
 Dependabot configuration is set at the repository level. Each repo should have its own `dependabot.yml` based on its specific needs. This repo contains a template that can be copied.
-
-## Maintenance
-
-This repository is maintained by [@manifold-eng/devops-team](https://github.com/orgs/manifold-eng/teams/devops-team).
 
 ## License
 

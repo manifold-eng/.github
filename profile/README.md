@@ -12,5 +12,5 @@ Earlier names for this product were MindFrame and Chatbooks. Its repository is p
 
 | Repository | What it is |
 |------------|------------|
-| [`platform-api`](https://github.com/manifold-eng/platform-api), [`platform-web`](https://github.com/manifold-eng/platform-web), [`platform-infra`](https://github.com/manifold-eng/platform-infra), [`platform-docs`](https://github.com/manifold-eng/platform-docs) | The December 2025 MindFrame build, an earlier version of the product |
-| [`.github`](https://github.com/manifold-eng/.github) | Organization-wide templates and reusable workflows |
+| `executive` | The product. Private. The earlier builds, including the December 2025 MindFrame platform, are kept in its commit history |
+| [`.github`](https://github.com/manifold-eng/.github) | This profile, and the default issue and pull request templates for the organization's repositories |
