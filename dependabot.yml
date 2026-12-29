@@ -32,7 +32,7 @@ updates:
       - "dependencies"
       - "python"
     reviewers:
-      - "mindframe-io/backend-team"
+      - "manifold-eng/backend-team"
 
   # Node.js dependencies (platform-web)
   - package-ecosystem: "npm"
@@ -64,7 +64,7 @@ updates:
       - "dependencies"
       - "javascript"
     reviewers:
-      - "mindframe-io/frontend-team"
+      - "manifold-eng/frontend-team"
     registries:
       - npm-npmjs
 
@@ -83,7 +83,7 @@ updates:
       - "dependencies"
       - "terraform"
     reviewers:
-      - "mindframe-io/devops-team"
+      - "manifold-eng/devops-team"
 
   # Docker base images
   - package-ecosystem: "docker"
@@ -100,7 +100,7 @@ updates:
       - "dependencies"
       - "docker"
     reviewers:
-      - "mindframe-io/devops-team"
+      - "manifold-eng/devops-team"
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
@@ -117,4 +117,4 @@ updates:
       - "dependencies"
       - "ci"
     reviewers:
-      - "mindframe-io/devops-team"
+      - "manifold-eng/devops-team"

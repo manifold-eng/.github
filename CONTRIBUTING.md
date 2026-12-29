@@ -54,7 +54,7 @@ MindFrame uses a polyrepo architecture:
 
 ```bash
 # Clone the repository
-git clone https://github.com/mindframe-io/platform-api.git
+git clone https://github.com/manifold-eng/platform-api.git
 cd platform-api
 
 # Create virtual environment
@@ -78,7 +78,7 @@ uvicorn mindframe_api.main:app --reload
 
 ```bash
 # Clone the repository
-git clone https://github.com/mindframe-io/platform-web.git
+git clone https://github.com/manifold-eng/platform-web.git
 cd platform-web
 
 # Install dependencies

@@ -1,13 +1,13 @@
 # .github
 
-This repository contains organization-wide GitHub configurations for the [MindFrame](https://github.com/mindframe-io) organization.
+This repository contains organization-wide GitHub configurations for the [Manifold](https://github.com/manifold-eng) engineering organization.
 
 ## Contents
 
 ```
 .github/
 ├── profile/
-│   └── README.md           # Organization profile (shown on github.com/mindframe-io)
+│   └── README.md           # Organization profile (shown on github.com/manifold-eng)
 ├── ISSUE_TEMPLATE/
 │   ├── bug_report.yml      # Bug report template
 │   ├── feature_request.yml # Feature request template
@@ -45,12 +45,12 @@ on: [push, pull_request]
 
 jobs:
   python-ci:
-    uses: mindframe-io/.github/.github/workflows/ci-python.yml@main
+    uses: manifold-eng/.github/.github/workflows/ci-python.yml@main
     with:
       python-version: '3.12'
 
   node-ci:
-    uses: mindframe-io/.github/.github/workflows/ci-node.yml@main
+    uses: manifold-eng/.github/.github/workflows/ci-node.yml@main
     with:
       node-version: '20'
 ```
@@ -61,7 +61,7 @@ Dependabot configuration is set at the repository level. Each repo should have i
 
 ## Maintenance
 
-This repository is maintained by [@mindframe-io/devops-team](https://github.com/orgs/mindframe-io/teams/devops-team).
+This repository is maintained by [@manifold-eng/devops-team](https://github.com/orgs/manifold-eng/teams/devops-team).
 
 ## License
 
